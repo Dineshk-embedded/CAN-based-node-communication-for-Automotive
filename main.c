@@ -1,11 +1,7 @@
 
 /* File:   main.c
- * Author: Suchithra S
- *
- * Created on 24 April, 2026, 10:11 AM
- */
-
-
+ * Author: Dinesh Kumar S
+*/
 #include <xc.h>
 #include <stdint.h>
 #include "can.h"
