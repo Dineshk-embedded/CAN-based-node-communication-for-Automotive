@@ -1,10 +1,3 @@
-/*
- * File:   clcd.c
- * Author: Suchithra.S
- *
- * Created on 24 April, 2026, 10:11 AM
- */
-
 #include <xc.h>
 #include "clcd.h"
 
