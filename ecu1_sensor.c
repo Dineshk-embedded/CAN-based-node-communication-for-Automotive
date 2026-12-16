@@ -1,10 +1,3 @@
-/*
- * File:   ecu1_sensor.c
- * Author: Suchithra S
- *
- * Created on 24 April, 2026, 10:29 AM
- */
-
 #include "ecu1_sensor.h"
 #include "adc.h"
 #include "can.h"
