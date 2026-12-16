@@ -1,10 +1,3 @@
-/*
- * File:   main.c
- * Author: Suchithra S
- *
- * Created on 17 April, 2026, 9:38 AM
- */
-
 #include <xc.h>
 #include "ecu1_sensor.h"
 #include "adc.h"
