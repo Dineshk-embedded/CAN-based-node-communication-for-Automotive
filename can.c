@@ -1,9 +1,4 @@
-/*
- * File:   can.c
- * Author: Suchithra S
- *
- * Created on 23 April, 2026, 9:55 PM
- */
+
 
 /* File for CAN configuration, message ID setup, data transmission, and reception */
 #include <xc.h>
