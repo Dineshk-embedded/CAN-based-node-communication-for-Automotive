@@ -1,11 +1,3 @@
-/*
- * File:   timer0.c
- * Author: MANASA
- *
- * Created on 24 April, 2026, 10:13 AM
- */
-
-
 #include <xc.h>
 #include "timer0.h"
 
