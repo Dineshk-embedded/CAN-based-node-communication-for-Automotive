@@ -1,10 +1,3 @@
-/* 
- * File:   message_handler.h
- * Author: Sapthagiri
- *
- * Created on 21 March, 2025, 12:36 PM
- */
-
 #ifndef MESSAGE_HANDLER_H
 #define	MESSAGE_HANDLER_H
 #include <stdint.h>
