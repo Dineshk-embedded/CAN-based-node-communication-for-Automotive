@@ -1,10 +1,3 @@
-/* 
- * File:   msg_id.h
- * Author: Emertxe
- *
- * Created on March 20, 2025, 5:53 PM
- */
-
 #ifndef MSG_ID_H
 #define	MSG_ID_H
 
