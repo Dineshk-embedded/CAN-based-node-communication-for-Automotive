@@ -1,9 +1,3 @@
-/* 
- * File:   ecu1_sensor.h
- * Author: Emertxe
- *
- * Created on March 20, 2025, 6:14 PM
- */
 #ifndef ECU2_SENSOR_H
 #define	ECU2_SENSOR_H
 
